@@ -56,11 +56,9 @@ Add calendar view to one of the Activities in existing projects Display current 
 
 ![](https://github.com/tipparaju2010/ICPMobile7/blob/main/Screen/8.jpeg)
 
-# Creating Signed APK:
-
-
 ![](https://github.com/tipparaju2010/ICPMobile7/blob/main/Screen/9.jpeg)
 
+# Creating Signed APK:
 ![](https://github.com/tipparaju2010/ICPMobile7/blob/main/Screen/10.png)
 
 ![](https://github.com/tipparaju2010/ICPMobile7/blob/main/Screen/11.png)
