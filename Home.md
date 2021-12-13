@@ -35,17 +35,17 @@ Add calendar view to one of the Activities in existing projects Display current 
 
 ***
 
-### Create Event Method:
+# Create Event Method:
 
 ![](https://github.com/tipparaju2010/ICPMobile7/blob/main/Screen/1.png)
 
-### Calender Text Update:
+# Calender Text Update:
 ![](https://github.com/tipparaju2010/ICPMobile7/blob/main/Screen/2.png)
 
-### Calender Layout Changes
+# Calender Layout Changes
 ![](https://github.com/tipparaju2010/ICPMobile7/blob/main/Screen/3.png)
 
-### Views:
+# Views:
 ![](https://github.com/tipparaju2010/ICPMobile7/blob/main/Screen/4.png)
 
 ![](https://github.com/tipparaju2010/ICPMobile7/blob/main/Screen/5.png)
@@ -56,7 +56,9 @@ Add calendar view to one of the Activities in existing projects Display current 
 
 ![](https://github.com/tipparaju2010/ICPMobile7/blob/main/Screen/8.jpeg)
 
-### Creating Signed APK:
+# Creating Signed APK:
+
+
 ![](https://github.com/tipparaju2010/ICPMobile7/blob/main/Screen/9.jpeg)
 
 ![](https://github.com/tipparaju2010/ICPMobile7/blob/main/Screen/10.png)
