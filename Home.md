@@ -18,7 +18,7 @@ Partner Email: rkp4b@umsystem.edu
 
 GitHub Link: https://github.com/UMKC-APL-WebMobileProgramming/ICP14-tipparaju2010
 
-Video Link: https://umsystem.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=8dfc4ea7-26ea-446c-98ee-adfd002ad9fc
+Video Link: https://umsystem.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=e8fcef55-2aa7-4eb7-bf21-adfd00b61691
 
 Wiki Link: https://github.com/tipparaju2010/ICPMobile7/wiki/_new
 
