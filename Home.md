@@ -1,0 +1,36 @@
+Welcome to the ICPMobile7 wiki!
+
+# Mobile_ICP14
+***
+
+* ICP Group 22
+* Name : Sri Harsha Tipparaju
+* Email : htnfb@umsystem.edu
+
+## My Partner:
+
+***
+Partner Name : Rithin Paul Reddy
+Partner Email: rkp4b@umsystem.edu
+
+## My Report ,Source code and video links :
+***
+
+GitHub Link: https://github.com/UMKC-APL-WebMobileProgramming/ICP14-tipparaju2010
+
+Video Link: https://umsystem.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=8dfc4ea7-26ea-446c-98ee-adfd002ad9fc
+
+Wiki Link: https://github.com/tipparaju2010/ICPMobile7/wiki/_new
+
+
+***
+Ojective of the ICP :
+
+Add calendar view to one of the Activities in existing projects Display current date,and when the user clicks on any date,then the date should be displayed as shown in the image Create a calendar event Generate signed APK for the source code.
+
+***
+
+
+# Source Code :
+
+***
